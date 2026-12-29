@@ -1,0 +1,71 @@
+{
+  "name": "Middle-Eastern Insurgent Squad",
+  "slot": "Standard Infantry",
+  "description": "",
+  "models": 5,
+  "details": {
+    "Unit Composition": "5 Insurgent",
+    "Unit Type": "Basic Infantry",
+    "Base Size": "25mm",
+    "Standard Weapon": "Mosin Nagant"
+  },
+  "movement": {
+    "Advance": "6",
+    "Run": "12"
+  },
+  "points": {
+    "Inexperienced": 25,
+    "Regular": 45,
+    "Veteran": 55
+  },
+  "stats": {
+    "Damage Value": ["3+","4+", "5+"],
+    "Morale Value": ["8+","9+", "10+"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 0,
+    "Initiative": 0
+  },
+  "options": [
+    {
+      "name": "Additional Insurgents",
+      "note": "No Mixed Quality",
+      "points": {
+        "Inexperienced": 5,
+        "Regular": 9,
+        "Veteran": 11
+      },
+      "limit": 5,
+      "adds_models": true
+    },
+    {
+      "name": "Replace Mosin Nagant with AKM",
+      "for": "Insurgent",
+      "points": 2,
+      "replaces": "Mosin Nagant"
+    },
+    {
+      "name": "One man may take a PKM",
+      "for": "Insurgent",
+      "points": 10,
+      "replaces": "Mosin Nagant",
+      "limit": 1
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "RPG-7s",
+      "points": 2,
+      "weapons": [
+        {"name": "RPG-7", "range": 12, "shots": 1, "pen": "+6", "special_rules": ["Shaped Charge","Anti-Tank Launchers"]}
+      ]
+    }
+  ],
+  "special_rules": ["Fieldcraft","Infiltrators","Scouts","Tough Fighters","Disorderly"],
+  "weapons": [
+    {"name": "Mosin Nagant", "range": 24, "shots": 1, "pen": "-", "special_rules": []},
+    {"name": "AKM","range": 18,"shots": 2,"pen": "-","special_rules": []},
+    {"name": "PKM","range": 24,"shots": 2,"pen": "+1","special_rules": ["Machine Gun","Team Weapon"]}
+  ]
+}

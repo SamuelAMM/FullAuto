@@ -1,0 +1,31 @@
+{
+  "name": "Middle-Eastern Insurgents Platoon",
+  "description": "",
+  "platoon_special_rules": ["Blends In"],
+  "slots": [
+    {
+      "slot": "Standard Infantry",
+      "units": ["insurgent_squad","Civilians"],
+      "min": 2,
+      "max": 5,
+      "symbol": "infantry",
+      "size": 2
+    },
+    {
+      "slot": "Armored Vehicle",
+      "units": ["Technical"],
+      "min": 0,
+      "max": 2,
+      "symbol": "mechanized",
+      "size": 1
+    },
+    {
+      "slot": "Support",
+      "units": ["Explosive Vest Squad"],
+      "min": 0,
+      "max": 4,
+      "symbol": "artillery",
+      "size": 1
+    }
+  ]
+}

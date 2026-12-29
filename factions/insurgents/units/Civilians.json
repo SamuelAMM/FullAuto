@@ -1,0 +1,32 @@
+{
+  "name": "Civilians",
+  "slot": "Standard Infantry",
+  "description": "",
+  "models": 10,
+  "details": {
+    "Unit Composition": "10 Civilians",
+    "Unit Type": "Basic Infantry",
+    "Base Size": "25mm",
+    "Standard Weapon": "Unarmed"
+  },
+  "movement": {
+    "Advance": "6",
+    "Run": "12"
+  },
+  "points": {
+    "Inexperienced": 40
+  },
+  "stats": {
+    "Damage Value": ["3+"],
+    "Morale Value": ["7+"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 0,
+    "Initiative": 0
+  },
+  "options": [],
+  "upgrades": [],
+  "special_rules": ["Civilians", "Infiltrators"],
+  "weapons": []
+}

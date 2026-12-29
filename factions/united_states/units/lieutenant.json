@@ -1,0 +1,106 @@
+{
+  "name": "Army Lieutenant",
+  "slot": "Commander",
+  "description": "",
+  "models": 1,
+  "details": {
+    "Unit Composition": "1 Lieutenant",
+    "Unit Type": "Commander",
+    "Base Size": "25mm",
+    "Standard Weapon": "M4A1"
+  },
+  "movement": {
+    "Advance": "6",
+    "Run": "12"
+  },
+  "points": {
+    "Regular": 60,
+    "Veteran": 75
+  },
+  "stats": {
+    "Damage Value": ["4+", "5+"],
+    "Morale Value": ["9", "10"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 0,
+    "Initiative": 1
+  },
+  "options": [
+    {
+      "name": "Additional Infantrymen",
+      "note": "No Mixed Quality",
+      "for": "Infantryman",
+      "points": {
+        "Regular": 16,
+        "Veteran": 19
+      },
+      "limit": 4,
+      "adds_models": true
+    },
+    {
+      "name": "The Lieutenant may replace M4A1 with M7A1 (Sig Spear)",
+      "for": "Lieutenant",
+      "points": 5,
+      "replaces": "M4A1"
+    },
+    {
+      "name": "The Lieutenant may take *one* of the following:",
+      "for": "Lieutenant",
+      "limit": 1,
+      "per": "Lieutenant",
+      "choices": [
+        {"name": "+1 Guts", "points": 10, "special_statistics": {"Guts": 1}},
+        {"name": "+2 Guts", "points": 20, "special_statistics": {"Guts": 2}},
+        {"name": "+1 Luck", "points": 15, "special_statistics": {"Luck": 1}},
+        {"name": "+2 Luck", "points": 30, "special_statistics": {"Luck": 2}}
+      ]
+    },
+    {
+      "name": "The Lieutenant may be Inexperienced",
+      "for": "Lieutenant",
+      "points": -30,
+      "special_rules": ["Inexperienced"]
+    },
+    {
+      "name": "The Lieutenant may take a Radio",
+      "for": "Lieutenant",
+      "points": 10,
+      "special_rules": ["Radios"]
+    },
+    {
+      "name": "Replace M4A1 with M7A1 (Sig Spear)",
+      "for": "Infantryman",
+      "points": 5,
+      "replaces": "M4A1"
+    },
+    {
+      "name": "One man may take a SAW",
+      "for": "Infantryman",
+      "points": 10,
+      "replaces": "M4A1",
+      "limit": 1
+    },
+    {
+      "name": "One man may take a M250 (SIG LMG-6.8)",
+      "for": "Infantryman",
+      "points": 15,
+      "replaces": "M4A1",
+      "limit": 1
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Body Armour",
+      "points": 3,
+      "special_rules": ["Body Armour"]
+    }
+  ],
+  "special_rules": [],
+  "weapons": [
+    {"name": "M4A1", "range": 18, "shots": 2, "pen": "-", "special_rules": ["Assault"]},
+    {"name": "M7A1 (Sig Spear)","range": 24,"shots": 2,"pen": "+1","special_rules": ["Assault"]},
+    {"name": "SAW","range": 24,"shots": 4,"pen": "-","special_rules": ["Assault","Machine Gun"]},
+    {"name": "M250 (SIG LMG-6.8)","range": 36,"shots": 3,"pen": "+1","special_rules": ["Machine Gun","Team Weapon"]}
+  ]
+}

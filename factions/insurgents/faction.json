@@ -1,0 +1,5 @@
+{
+  "name": "Insurgents",
+  "order": 2,
+  "army_special_rules": ["Home Turf","Organized Disorganization"]
+}

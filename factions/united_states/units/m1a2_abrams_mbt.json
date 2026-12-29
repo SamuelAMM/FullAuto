@@ -1,0 +1,44 @@
+{
+  "name": "M1A2 Abrams",
+  "slot": "Main Battle Tank",
+  "description": "",
+  "models": 1,
+  "details": {
+    "Unit Composition": "1 Main Battle Tank",
+    "Unit Type": "Vehicle",
+    "Base Size": "N/A",
+    "Standard Weapon": "1 M256 120mm L/44 Cannon, 1 Co-axial Light Machine Gun"
+  },
+  "movement": {
+    "Advance": "12",
+    "Run": "24"
+  },
+  "points": {
+    "Inexperienced": 310,
+    "Regular": 350,
+    "Veteran": 390
+  },
+  "stats": {
+    "Damage Value": ["9+ (Tank)"],
+    "Morale Value": ["8", "9", "10"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 0,
+    "Initiative": 0
+  },
+  "options": [],
+  "upgrades": [
+    {
+      "name": "ERA",
+      "points": 30,
+      "special_rules": ["Explosive-Reactive Armour"]
+    }
+  ],
+  "special_rules": ["Radios","Composite Front Armour","Shoot And Scoot","Stabilized"],
+  "weapons": [
+    {"name": "Co-Axial Light Machine Gun", "range": 36, "shots": 4, "pen": "-", "special_rules": ["Machine Gun"]},
+    {"name": "M256 120mm L/44 Cannon (APFS-DS)", "range": 120, "shots": 1, "pen": "+10", "special_rules": ["Advanced Targeting Computer","Anti-Tank Gun","Mode"]},
+    {"name": "M256 120mm L/44 Cannon (HEAT)", "range": 120, "shots": 1, "pen": "HE", "special_rules": ["HE(3\")","Shaped Charge","Mode"]}
+  ]
+}

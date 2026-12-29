@@ -1,0 +1,53 @@
+{
+  "name": "SAS Squad",
+  "slot": "Standard Infantry",
+  "description": "",
+  "models": 5,
+  "details": {
+    "Unit Composition": "1 Sergeant, 4 Infantrymen",
+    "Unit Type": "Basic Infantry",
+    "Base Size": "25mm",
+    "Standard Weapon": "SA80"
+  },
+  "movement": {
+    "Advance": "8",
+    "Run": "16"
+  },
+  "points": {
+    "Veteran": 120
+  },
+  "stats": {
+    "Damage Value": ["6+"],
+    "Morale Value": ["10+"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 0,
+    "Initiative": 1
+  },
+  "options": [
+    {
+      "name": "Additional Infantrymen",
+      "note": "No Mixed Quality",
+      "points": {
+        "Veteran": 24
+      },
+      "limit": 5,
+      "adds_models": true
+    }
+
+  ],
+  "upgrades": [
+    {
+      "name": "NLAW Launchers",
+      "points": 5,
+      "weapons": [
+        {"name": "NLAW", "range": 12, "shots": 1, "pen": "+8", "special_rules": ["Assault", "Shaped Charge","Anti-Tank Launchers"]}
+      ]
+    }
+  ],
+  "special_rules": ["Body Armour","Radios","Who Dares Wins!"],
+  "weapons": [
+    {"name": "SA80", "range": 18, "shots": 2, "pen": "-", "special_rules": ["Assault"]}
+  ]
+}

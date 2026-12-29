@@ -1,0 +1,44 @@
+{
+  "name": "JTAC",
+  "slot": "Support",
+  "description": "",
+  "models": 1,
+  "details": {
+    "Unit Composition": "1 JTAC",
+    "Unit Type": "Support",
+    "Base Size": "25mm",
+    "Standard Weapon": "M4A1"
+  },
+  "movement": {
+    "Advance": "6",
+    "Run": "12"
+  },
+  "points": {
+    "Regular": 130,
+    "Veteran": 150
+  },
+  "stats": {
+    "Damage Value": ["4+", "5+"],
+    "Morale Value": ["9", "10"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 1,
+    "Initiative": 0
+  },
+  "options": [
+    {
+      "name": "The JTAC may replace M4A1 with M7A1 (Sig Spear)",
+      "for": "JTAC",
+      "points": 5,
+      "replaces": "M4A1"
+    }
+  ],
+  "upgrades": [],
+  "special_rules": ["Infiltrator","JTAC"],
+  "weapons": [
+    {"name": "M4A1", "range": 18, "shots": 2, "pen": "-", "special_rules": ["Assault"]},
+    {"name": "A10 - Guns", "range": 200, "shots": 4, "pen": "4", "special_rules": ["Aircraft","Top Attack"]},
+    {"name": "A10 - Bombs", "range": 200, "shots": 1, "pen": "-", "special_rules": ["Aircraft","HE(4\")"]}
+  ]
+}

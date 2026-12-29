@@ -1,0 +1,15 @@
+{
+  "name": "United Kingdom SAS Platoon",
+  "description": "",
+  "platoon_special_rules": [],
+  "slots": [
+    {
+      "slot": "Standard Infantry",
+      "units": ["SAS Squad"],
+      "min": 2,
+      "max": 2,
+      "symbol": "infantry",
+      "size": 2
+    }
+  ]
+}

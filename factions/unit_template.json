@@ -1,0 +1,94 @@
+{
+  "name": "Example Squad",
+  "slot": "Standard Infantry",
+  "description": "Background text shown in italics under the name.",
+  "models": 5,
+  "details": {
+    "Unit Composition": "1 Leader and 4 Soldiers",
+    "Unit Type": "Infantry",
+    "Base Size": "25mm",
+    "Standard Weapon": "Rifle"
+  },
+  "movement": {
+    "Advance": 6,
+    "Run": 12
+  },
+  "points": {
+    "Inexperienced": 10,
+    "Regular": 20,
+    "Veteran": 30
+  },
+  "stats": {
+    "Damage Value": ["1+", "2+", "3+"],
+    "Morale Value": ["1", "2", "3"]
+  },
+  "special_statistics": {
+    "Guts": 1,
+    "Luck": 0,
+    "Initiative": 0
+  },
+  "options": [
+    {
+      "name": "Additional Soldiers",
+      "note": "No Mixed Quality",
+      "points": {
+        "Inexperienced": 1,
+        "Regular": 2,
+        "Veteran": 3
+      },
+      "limit": 5,
+      "adds_models": true
+    },
+    {
+      "name": "Replace Rifle with Example Gun",
+      "points": 4,
+      "limit": 2,
+      "replaces": "Rifle"
+    },
+    {
+      "name": "Replace Rifle with Special Gun",
+      "note": "only if Example Training taken",
+      "points": 10,
+      "limit": 1,
+      "replaces": "Rifle",
+      "requires": "Example Training"
+    },
+    {
+      "name": "The Leader may take *one* of the following:",
+      "limit": 1,
+      "per": "Leader",
+      "choices": [
+        {"name": "Guts", "points": 10, "special_statistics": {"Guts": 1}},
+        {"name": "Luck", "points": 15, "special_statistics": {"Luck": 1}}
+      ]
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Example Training",
+      "points": 1
+    },
+    {
+      "name": "Example Drawback",
+      "note": "Inexperienced squads only",
+      "points": -1,
+      "only_for": ["Inexperienced"]
+    }
+  ],
+  "special_rules": [
+    "Example Blast (6\")",
+    {
+      "name": "Example Rule",
+      "text": "What the rule does, with *italics*, **bold** and a range of 12\".\n- A bullet\n- Another bullet"
+    },
+    {
+      "name": "Example Bought Rule",
+      "text": "Has points, so the player clicks to take it.",
+      "points": 5
+    }
+  ],
+  "weapons": [
+    {"name": "Example Rifle", "range": 24, "shots": 1, "pen": "-"},
+    {"name": "Example Launcher", "range": "36", "shots": "D6", "pen": "+2", "special_rules": ["Example Blast (3\")"]}
+  ]
+}

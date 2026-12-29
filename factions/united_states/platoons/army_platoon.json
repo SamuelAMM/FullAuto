@@ -1,0 +1,48 @@
+{
+  "name": "United States Army Mechanized Platoon",
+  "description": "",
+  "platoon_special_rules": [],
+  "slots": [
+    {
+      "slot": "Commander",
+      "units": ["lieutenant"],
+      "label": "Commander (LT)",
+      "min": 1,
+      "max": 1,
+      "symbol": "hq",
+      "size": 1
+    },
+    {
+      "slot": "Standard Infantry",
+      "units": ["army_squad"],
+      "min": 2,
+      "max": 2,
+      "symbol": "infantry",
+      "size": 2
+    },
+    {
+      "slot": "Armored Vehicle",
+      "units": ["bradley_ifv"],
+      "min": 0,
+      "max": 2,
+      "symbol": "mechanized",
+      "size": 1
+    },
+    {
+      "slot": "Main Battle Tank",
+      "units": ["m1a2_abrams_mbt"],
+      "min": 0,
+      "max": 1,
+      "symbol": "armor",
+      "size": 1
+    },
+    {
+      "slot": "Support",
+      "units": ["AT Squad","Army Sniper","JTAC"],
+      "min": 0,
+      "max": 4,
+      "symbol": "artillery",
+      "size": 1
+    }
+  ]
+}

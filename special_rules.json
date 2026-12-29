@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Assault",
+    "text": "This weapon suffers no penalty to hit as a result of ordering a unit to Advance, may use that weapon's Pen value in Close Combat, and count as *Tough Fighters*."
+  },
+  {
+    "name": "Tough Fighters",
+    "text": "*Tough Fighters* roll one additional Die when making attacks in Close Combat."
+  },
+  {
+    "name": "Body Armour",
+    "text": "When rolling to damage a unit with Body Armour with attacks without a Pen value (Ranged or at Close Quarters), or with HE, apply a -1 modifier to the roll."
+  },
+  {
+    "name": "Machine Gun",
+    "text": "When a squad with at least one weapon with this rule is selected to shoot as a result of an **Ambush** Order placed next to it, the player who declares that Ambush may elect to only roll to hit with this weapon. If they do, they do not need to flip their Order Die to **Fire** after executing the Order, and, if they score at least one hit on an enemy squad as a result, that squad may not move and suffers 2 pins."
+  },
+  {
+    "name": "Inexperienced",
+    "text": "When *Inexperienced* Commanders use their *Snap-To!* Ability, squads they use the ability on must pass an Order Test, regardless of how many pins they have. If they fail, roll the Order Dice - the unit must execute this order, whatever it is."
+  },
+  {
+    "name": "Radios",
+    "text": "Whenever a unit measures a range for one of its' abilities, any other friendly unit with the Radios rule counts as within range."
+  },
+  {
+    "name": "Guided",
+    "text": "Whenever you select a Guided weapon to shoot with, and that weapon is the only one you shoot this turn, you may instead choose to make an Order Test. If you pass, count that shot as having hit the target, proceeding to the Roll to Damage and Cover Save steps."
+  },
+  {
+    "name": "Explosive-Reactive Armour",
+    "text": "Whenever a weapon with the Shaped Charge rule rolls to damage a unit with this rule, halve the Penetration of that weapon."
+  },
+  {
+    "name": "Composite Front Armour",
+    "text": "All shots hitting the Front Armour of this vehicle count the Damage Value as 5 higher than the value given in its Army List entry."
+  },
+  {
+    "name": "Advanced Targeting Computer",
+    "text": "Whenever this weapon is selected to shoot and successfully hits a target, that target may not make a Cover Save."
+  },
+  {
+    "name": "Shoot And Scoot",
+    "text": "When issued an Advance Order, this unit may elect to move and shoot in any combination it chooses, as long as it does not move more than its max Advance speed or shoot more than once."
+  },
+  {
+    "name": "Scouts",
+    "text": "At the start of the game, after deployment but before the first turn is decided, this unit may make one **Run** or **Advance** Order for free, but may not shoot if it chooses to Advance."
+  },
+  {
+    "name": "JTAC",
+    "text": "When a JTAC is given a **Fire** Order, it may elect to call in an airstrike. To do so, make an Order Test. On a Success, you may select one of the *Aircraft* weapon profiles on this unit's entry to shoot with."
+  },
+  {
+    "name": "Top Attack",
+    "text": "Hits from this weapon always hit the Top Armour of a Vehicle."
+  },
+  {
+    "name": "Who Dares Wins!",
+    "text": "XXX"
+  },
+  {
+    "name": "Disorderly",
+    "text": "Whenever this unit is assigned an Order, roll the Order Die. The Squad *must* execute that order, whatever it is. If the first Order was not **Down** or **Run**, you may flip this units' Order Die to any face of their choosing and make an Order Test. On a success, the squad performs that order. On a Failure, it goes **Down**."
+  },
+  {
+    "name": "Home Turf",
+    "text": "Units in this army with the *Infiltrators* Special Rule can *always* Infiltrate into Buildings, regardless of how far those buildings are from enemy units."
+  },
+  {
+    "name": "Organized Disorganization",
+    "text": "Insurgents do not have a codified command structure. To that end, they do not have NCOs and do not receive penalties for their lack thereof."
+  },
+  {
+    "name": "Bomb Vest",
+    "text": "Once per game, this unit can detonate its' explosive vest. When it does so, center an HE(4\") template on this unit and resolve hits as normal, then remove the unit from play. If this unit strikes any Vehicles when you do so, those vehicles take pins as normal and then take a Morale Test. Vehicles who fail are removed."
+  },
+  {
+    "name": "Multiples",
+    "text": "Whenever you take this unit during list-building, each model in this unit counts as its own unit with its' own Order Dice."
+  },
+  {
+    "name": "Blends In",
+    "text": "Whenever units from this Platoon are within 6\" of terrain or units with the *Civilians* Special Rule, and have not yet attacked this game, they cannot be targeted with an attack unless the targeting unit is within 12\" and passes a Morale Check."
+  },
+  {
+    "name": "Civilians",
+    "text": "Units of Civilians are not active combatants, but can frequently be found on battlefields, for better or for worse. Civilians have the following rules: \n - The first time a unit with this Special Rule is successfully hit with an attack, it is removed from play. \n - Units may not intentionally target units with this Special Rule. \n - Whenever this unit is assigned an Order Die, it must make an Order Test. On a Success, it must be issued the **Run** Order. On a Failure, it must be issued the **Down** Order. \n - Units, hostile or otherwise, may not draw line of sight for their attacks through this unit unless it is **Down**. \n - Any Unit, Friend or Foe, may use *Snap-to!* on this unit if they are within 12\". If they do so, this unit makes an Order Test. On a Success, this unit goes **Down**. On a Failure, this unit's owner may choose to either issue them a **Run** or **Down** Order."
+  },
+  {
+    "name": "Stabilized",
+    "text": "Weapons fired by this unit ignore the normal to-hit penalty for moving and shooting."
+  }
+]

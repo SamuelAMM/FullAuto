@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Full Auto</title>
+  <link rel="icon" href="data:,">
+  <script>
+    // Before the page is drawn, so that dark mode does not flash white.
+    if (/(^|; )fa_theme=dark(;|$)/.test(document.cookie)) document.documentElement.dataset.theme = "dark";
+  </script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">Full Auto</a>
+    <div class="top-right">
+      <span id="save-status" role="status"></span>
+      <button type="button" id="theme" class="small">Dark mode</button>
+    </div>
+  </header>
+  <div id="problems"></div>
+  <main id="app"></main>
+
+  <dialog id="consent" aria-labelledby="consent-title">
+    <h2 id="consent-title">Save your lists with cookies?</h2>
+    <p>Full Auto stores your army lists, and whether you use dark mode, in cookies in this browser. They are used for nothing else.</p>
+    <p>If you decline, you can still build lists, but they will be gone when you close or reload the page.</p>
+    <div class="actions">
+      <button type="button" id="consent-no">Decline</button>
+      <button type="button" id="consent-yes" class="primary">Accept cookies</button>
+    </div>
+  </dialog>
+
+  <dialog id="preview" aria-label="Preview">
+    <div id="preview-body"></div>
+    <div class="actions"><button type="button" id="preview-close">Close</button></div>
+  </dialog>
+
+  <script>window.GAME = {{ data | tojson }};</script>
+  <script src="{{ url_for('static', filename='storage.js') }}"></script>
+  <script src="{{ url_for('static', filename='rules.js') }}"></script>
+  <script src="{{ url_for('static', filename='text.js') }}"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

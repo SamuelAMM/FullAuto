@@ -1,0 +1,70 @@
+{
+  "name": "Technical",
+  "slot": "Armored Vehicle",
+  "description": "",
+  "models": 1,
+  "details": {
+    "Unit Composition": "1 Truck",
+    "Unit Type": "Vehicle",
+    "Base Size": "N/A",
+    "Standard Weapon": "1 DShk \"Dushka\""
+  },
+  "movement": {
+    "Advance": "12",
+    "Run": "24"
+  },
+  "points": {
+    "Inexperienced": 80,
+    "Regular": 100,
+    "Veteran": 120
+  },
+  "stats": {
+    "Damage Value": ["6+ (Soft-Skinned)"],
+    "Morale Value": ["8", "9", "10"]
+  },
+  "transport": 1,
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 1,
+    "Initiative": 0
+  },
+  "options": [
+    {
+      "name": "The Technical may take *one* of the following:",
+      "for": "Truck",
+      "limit": 1,
+      "per": "Truck",
+      "choices": [
+        {"name": "+1 Guts", "points": 15, "special_statistics": {"Guts": 1}},
+        {"name": "+2 Guts", "points": 30, "special_statistics": {"Guts": 2}}
+      ]
+    },
+    {
+      "name": "Replace DShk \"Dushka\" with SPG-9 Recoiless Rifle",
+      "for": "Truck",
+      "points": 20,
+      "replaces": "DShk \"Dushka\"",
+      "limit": 1
+    },
+    {
+      "name": "Replace DShk \"Dushka\" with ZU-23-2",
+      "for": "Truck",
+      "points": 30,
+      "replaces": "DShk \"Dushka\"",
+      "limit": 1
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Reinforced Front Armour",
+      "points": 20,
+      "special_rules": ["Reinforced Front Armour"]
+    }
+  ],
+  "special_rules": ["Recce","Shoot And Scoot","Open-Topped"],
+  "weapons": [
+    {"name": "DShk \"Dushka\"", "range": 36, "shots": 6, "pen": "+1", "special_rules": ["Machine Gun"]},
+    {"name": "SPG-9 Recoiless Rifle", "range": 48, "shots": 1, "pen": "+6", "special_rules": ["HE(2\")","Shaped Charge"]},
+    {"name": "ZU-23-2", "range": 48, "shots": 4, "pen": "+2", "special_rules": ["HE(1\")"]}
+  ]
+}

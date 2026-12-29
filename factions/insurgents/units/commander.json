@@ -1,0 +1,34 @@
+{
+  "name": "Commander",
+  "slot": "Commander",
+  "description": "",
+  "models": 1,
+  "details": {
+    "Unit Composition": "",
+    "Unit Type": "",
+    "Base Size": "",
+    "Standard Weapon": ""
+  },
+  "movement": {
+    "Advance": "",
+    "Run": ""
+  },
+  "points": {
+    "Inexperienced": null,
+    "Regular": null,
+    "Veteran": null
+  },
+  "stats": {
+    "Damage Value": ["", "", ""],
+    "Morale Value": ["", "", ""]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 0,
+    "Initiative": 0
+  },
+  "options": [],
+  "upgrades": [],
+  "special_rules": [],
+  "weapons": []
+}

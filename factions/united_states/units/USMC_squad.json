@@ -1,0 +1,68 @@
+{
+  "name": "USMC Squad",
+  "slot": "Standard Infantry",
+  "description": "",
+  "models": 5,
+  "details": {
+    "Unit Composition": "1 Sergeant, 4 Infantrymen",
+    "Unit Type": "Basic Infantry",
+    "Base Size": "25mm",
+    "Standard Weapon": "M4A1"
+  },
+  "movement": {
+    "Advance": "8",
+    "Run": "16"
+  },
+  "points": {
+    "Regular": 80,
+    "Veteran": 95
+  },
+  "stats": {
+    "Damage Value": ["4+", "5+"],
+    "Morale Value": ["9+", "10+"]
+  },
+  "special_statistics": {
+    "Guts": 1,
+    "Luck": 0,
+    "Initiative": 0
+  },
+  "options": [
+    {
+      "name": "Additional Infantrymen",
+      "note": "No Mixed Quality",
+      "points": {
+        "Regular": 16,
+        "Veteran": 19
+      },
+      "limit": 5,
+      "adds_models": true
+    },
+    {
+      "name": "One man may take a SAW",
+      "for": "Infantryman",
+      "points": 10,
+      "replaces": "M4A1",
+      "limit": 1
+    }
+
+  ],
+  "upgrades": [
+    {
+      "name": "Body Armour",
+      "points": 3,
+      "special_rules": ["Body Armour"]
+    },
+    {
+      "name": "AT4 Launchers",
+      "points": 5,
+      "weapons": [
+        {"name": "AT4 Launcher", "range": 12, "shots": 1, "pen": "+8", "special_rules": ["Assault", "Shaped Charge","Anti-Tank Launchers"]}
+      ]
+    }
+  ],
+  "special_rules": ["Engineers","Fieldcraft","Scouts","Stubborn"],
+  "weapons": [
+    {"name": "M4A1", "range": 18, "shots": 2, "pen": "-", "special_rules": ["Assault"]},
+    {"name": "SAW","range": 24,"shots": 4,"pen": "-","special_rules": ["Assault","Machine Gun"]}
+  ]
+}

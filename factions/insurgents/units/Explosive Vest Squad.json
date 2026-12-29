@@ -1,0 +1,42 @@
+{
+  "name": "Suicide Bombers",
+  "slot": "Support",
+  "description": "",
+  "models": 1,
+  "details": {
+    "Unit Composition": "1 Sergeant, 1 Infantryman",
+    "Unit Type": "Support",
+    "Base Size": "25mm",
+    "Standard Weapon": "Explosive Vests"
+  },
+  "movement": {
+    "Advance": "8",
+    "Run": "16"
+  },
+  "points": {
+    "Inexperienced": 20
+  },
+  "stats": {
+    "Damage Value": ["3+"],
+    "Morale Value": ["10"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 1,
+    "Initiative": 0
+  },
+  "options": [
+    {
+      "name": "Additional Suicide Bombers",
+      "note": "No Mixed Quality",
+      "points": {
+        "Inexperienced": 20
+      },
+      "limit": 2,
+      "adds_models": true
+    }
+  ],
+  "upgrades": [],
+  "special_rules": ["Fieldcraft","Infiltrators","Fearless","Bomb Vest","Multiples"],
+  "weapons": []
+}
