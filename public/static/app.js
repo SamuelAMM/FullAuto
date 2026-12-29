@@ -32,8 +32,10 @@ const heading = (text, note) =>
 /* ---------- saving ---------- */
 
 const saveStatus = document.getElementById("save-status");
+const stopButton = document.getElementById("stop-saving");
 
 function showStatus(ok) {
+  stopButton.hidden = !Storage.allowed();
   saveStatus.classList.toggle("warn", !ok);
   if (ok) saveStatus.replaceChildren("Saved");
   else if (Storage.allowed()) {
@@ -50,6 +52,13 @@ function change(list, action) {
   save(list);
   render();
 }
+
+stopButton.hidden = !Storage.allowed();
+stopButton.onclick = () => {
+  if (!confirm("Stop saving and delete this site's cookies?\n\nYour saved lists will be gone when you close or reload the page.")) return;
+  Storage.forget();
+  showStatus(false);
+};
 
 const themeButton = document.getElementById("theme");
 const theme = () => document.documentElement.dataset.theme ?? "light";

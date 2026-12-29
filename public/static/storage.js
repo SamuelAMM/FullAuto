@@ -80,5 +80,10 @@ const Storage = (() => {
 
   const saveTheme = (theme) => { if (allowed()) set("fa_theme", theme); };
 
-  return { allowed, allow: () => { set(CONSENT, "yes"); return allowed(); }, saveTheme, save, load, remove };
+  /* Withdraw consent: delete every cookie the site has set. */
+  function forget() {
+    for (const key of Object.keys(all())) if (key.startsWith("fa_")) drop(key);
+  }
+
+  return { allowed, forget, allow: () => { set(CONSENT, "yes"); return allowed(); }, saveTheme, save, load, remove };
 })();

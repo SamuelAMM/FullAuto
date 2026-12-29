@@ -16,6 +16,7 @@
     <a class="brand" href="#">Full Auto</a>
     <div class="top-right">
       <span id="save-status" role="status"></span>
+      <button type="button" id="stop-saving" class="link" hidden>Stop saving</button>
       <button type="button" id="theme" class="small">Dark mode</button>
     </div>
   </header>
@@ -24,7 +25,8 @@
 
   <dialog id="consent" aria-labelledby="consent-title">
     <h2 id="consent-title">Save your lists with cookies?</h2>
-    <p>Full Auto stores your army lists, and whether you use dark mode, in cookies in this browser. They are used for nothing else.</p>
+    <p>Full Auto stores your army lists, and whether you use dark mode, in cookies in this browser. They are used for nothing else and last up to a year.</p>
+    <p>You can change your mind at any time with “Stop saving” at the top of the page, which deletes them.</p>
     <p>If you decline, you can still build lists, but they will be gone when you close or reload the page.</p>
     <div class="actions">
       <button type="button" id="consent-no">Decline</button>
