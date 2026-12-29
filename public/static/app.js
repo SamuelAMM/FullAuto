@@ -4,6 +4,7 @@ const lists = Object.fromEntries(Storage.load().map((l) => [l.id, l]));
 const collapsed = new Set(); // ids of platoons and units the user has folded
 let openRule = null; // the weapon rule being explained, as { id, index }; only one at a time
 const ruleRows = new Map(); // how to redraw each row of rule boxes
+let adding = false;          // is the list of units open? Small screens only
 let targetId = null;         // platoon that new units go into
 
 /* ---------- helpers ---------- */
@@ -275,16 +276,16 @@ function unitCard(unit, entry, list, warning) {
     const text = isRule
       ? ruleText(rules[0], nameLabel(id, item))
       : [nameLabel(id, item), [...rules, ...choiceRules].map((rule) => h("div", { class: "option-rule" }, ruleText(rule)))];
-    return h("tbody", {}, h("tr", { class: `${off ? "off" : ""} ${clickable ? "clickable" : ""}`, onclick: clickable ? clickRow : null },
+    return h("tbody", {}, h("tr", { class: `${off ? "off" : ""} ${clickable ? "clickable" : ""} ${item.choices ? "has-choices" : lines ? "has-lines" : ""}`, onclick: clickable ? clickRow : null },
       h("td", { colspan: lines ? null : 2 }, h("div", { class: "bullet" }, text)),
       lines && h("td", { class: "names" }, h("div", { class: "lines left" }, lines.map((line) =>
         h("div", { class: line.current ? "current" : null },
           h(line.id ? "label" : "span", { for: line.id }, Text.inline(line.name)))))),
-      h("td", {}, lines
+      h("td", { class: "price" }, lines
         ? h("div", { class: "lines right" }, lines.map((line) =>
           h("div", { class: line.current ? "current" : null }, price(line.points, plain))))
-        : price(item.points, plain)),
-      h("td", {}, limit),
+        : h("span", {}, price(item.points, plain))),
+      h("td", { class: "limit" }, limit),
       !locked && h("td", { class: "take" }, control)));
   };
 
@@ -365,7 +366,7 @@ function unitCard(unit, entry, list, warning) {
     };
   };
 
-  const buyTable = (title, limitTitle, rows) => h("table", { class: "buy" },
+  const buyTable = (title, limitTitle, rows) => h("table", { class: limitTitle ? "buy" : "buy per-model" },
     h("thead", {}, h("tr", {}, h("th", { colspan: 2 }, title), h("th", {}, "Points per model"),
       h("th", {}, limitTitle), !locked && h("th", {}, "Taken"))),
     rows);
@@ -515,7 +516,9 @@ function sidebar(faction, list, target) {
       ...units.map(([, unit]) => unit.slot),
     ])].map((name) => group(name, "", units.filter(([, unit]) => unit.slot === name)));
 
-  return h("aside", {},
+  return h("aside", { class: adding ? "open" : null },
+    h("div", { class: "sheet-head" }, h("h2", {}, "Add to your list"),
+      h("button", { class: "primary", "data-key": "close-units", onclick: () => showUnits(false) }, "Done")),
     h("section", {}, h("h2", {}, "Platoons"),
       h("ul", {}, Object.entries(faction.platoons).map(([id, selector]) => h("li", {},
         h("button", {
@@ -574,6 +577,13 @@ function platoonSection(faction, list, platoon, index) {
     ]);
 }
 
+/* Open or close the list of units, which covers the page on small screens. */
+function showUnits(open) {
+  adding = open;
+  render();
+  app.querySelector(`[data-key="${open ? "close" : "open"}-units"]`)?.focus({ preventScroll: true });
+}
+
 function builderPage(list) {
   const faction = factions[list.faction];
   if (!faction) {
@@ -596,7 +606,12 @@ function builderPage(list) {
         h("b", {}, problems.length ? "Not legal yet" : "Legal list"),
         problems.length > 0 && h("ul", {}, problems.map((p) => h("li", {}, p)))),
       rulesBlock("Army special rules", faction.army_special_rules),
-      list.platoons.map((p, i) => platoonSection(faction, list, p, i))));
+      list.platoons.map((p, i) => platoonSection(faction, list, p, i))),
+    h("div", { class: "bottom-bar" },
+      h("span", {}, h("b", { class: "total" }, `${Rules.listPoints(faction, list)} pts`),
+        h("small", { class: problems.length ? "bad" : "good" }, problems.length ? "Not legal yet" : "Legal list")),
+      h("button", { class: "primary", "data-key": "open-units", onclick: () => showUnits(true) },
+        list.platoons.length ? "Add units" : "Add a platoon")));
 }
 
 /* ---------- drawing ---------- */
@@ -604,10 +619,13 @@ function builderPage(list) {
 function render() {
   const focused = document.activeElement?.dataset?.key;
   const scroll = window.scrollY;
+  const unitScroll = app.querySelector("aside")?.scrollTop ?? 0;
   const list = lists[location.hash.slice(1)];
   document.title = list ? `${list.name || "Untitled list"} \u2013 Full Auto` : "Full Auto";
   app.replaceChildren(list ? builderPage(list) : homePage());
+  document.body.classList.toggle("adding", adding && !!list);
   window.scrollTo(0, scroll);
+  app.querySelector("aside")?.scrollTo(0, unitScroll);
   // Everything was rebuilt, so put keyboard focus back where it was.
   if (focused) app.querySelector(`[data-key="${CSS.escape(focused)}"]`)?.focus({ preventScroll: true });
 }
@@ -635,6 +653,9 @@ if (window.GAME.problems.length) {
     h("b", {}, "Problems in the faction files"),
     h("ul", {}, window.GAME.problems.map((p) => h("li", {}, p))));
 }
-window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+window.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && adding && !document.querySelector("dialog[open]")) showUnits(false);
+});
+window.addEventListener("hashchange", () => { adding = false; render(); window.scrollTo(0, 0); });
 render();
 if (!Storage.allowed()) askConsent();
