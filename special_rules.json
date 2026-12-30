@@ -97,7 +97,11 @@
   },
   {
     "name": "Hefty",
-    "text": "A weapon with the *Hefty* Special Rule reduces the speeed of a unit who carries it by 2\"/4\".",
+    "text": "A weapon with the *Hefty* Special Rule reduces the speed of a unit who carries it by 2\"/4\".",
     "movement": {"Advance": -2, "Run": -4}
+  },
+  {
+    "name": "Active Protection Systems (APS)",
+    "text": "Weapons with the *Shaped Charge* Special Rule always count as hitting your Front Armour, regardless of any rules to the contrary."
   }
 ]

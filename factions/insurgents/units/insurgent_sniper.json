@@ -2,7 +2,7 @@
   "name": "Insurgent Sniper",
   "slot": "Support",
   "description": "",
-  "models": 2,
+  "models": 1,
   "details": {
     "Unit Composition": "1 Sniper",
     "Unit Type": "Support",
@@ -28,7 +28,7 @@
   },
   "options": [],
   "upgrades": [],
-  "special_rules": ["Infiltrator","Sniper"],
+  "special_rules": ["Infiltrators","Sniper"],
   "weapons": [
     {"name": "SVD 'Dragunov'","range": 36,"shots": 1,"pen": "-","special_rules": []}
   ]

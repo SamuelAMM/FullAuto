@@ -33,6 +33,11 @@
       "name": "ERA",
       "points": 30,
       "special_rules": ["Explosive-Reactive Armour"]
+    },
+    {
+      "name": "APS",
+      "points": 90,
+      "special_rules": ["Active Protection Systems (APS)"]
     }
   ],
   "special_rules": ["Radios","Composite Front Armour","Shoot And Scoot","Stabilized"],

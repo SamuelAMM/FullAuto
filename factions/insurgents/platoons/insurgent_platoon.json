@@ -5,7 +5,7 @@
   "slots": [
     {
       "slot": "Standard Infantry",
-      "units": ["insurgent_squad","Civilians"],
+      "units": ["insurgent_squad","Experienced Squad","Civilians"],
       "min": 2,
       "max": 5,
       "symbol": "infantry",

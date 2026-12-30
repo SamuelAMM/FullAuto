@@ -35,9 +35,10 @@
     }
   ],
   "upgrades": [],
-  "special_rules": ["Infiltrator","JTAC"],
+  "special_rules": ["Infiltrators","JTAC"],
   "weapons": [
     {"name": "M4A1", "range": 18, "shots": 2, "pen": "-", "special_rules": ["Assault"]},
+    {"name": "M7A1 (Sig Spear)","range": 24,"shots": 2,"pen": "+1","special_rules": ["Assault"]},
     {"name": "A10 - Guns", "range": 200, "shots": 4, "pen": "4", "special_rules": ["Aircraft","Top Attack"]},
     {"name": "A10 - Bombs", "range": 200, "shots": 1, "pen": "-", "special_rules": ["Aircraft","HE(4\")"]}
   ]

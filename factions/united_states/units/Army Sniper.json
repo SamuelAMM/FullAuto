@@ -54,9 +54,10 @@
       "special_rules": ["Body Armour"]
     }
   ],
-  "special_rules": ["Infiltrator","Sniper"],
+  "special_rules": ["Infiltrators","Sniper"],
   "weapons": [
     {"name": "M4A1", "range": 18, "shots": 2, "pen": "-", "special_rules": ["Assault"]},
+    {"name": "M7A1 (Sig Spear)","range": 24,"shots": 2,"pen": "+1","special_rules": ["Assault"]},
     {"name": "Mk22 (Barrett MRAD)","range": 36,"shots": 1,"pen": "+1","special_rules": []},
     {"name": "M107","range": 48,"shots": 1,"pen": "+2","special_rules": []}
   ]
