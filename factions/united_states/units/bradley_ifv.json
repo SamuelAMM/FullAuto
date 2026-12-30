@@ -38,12 +38,19 @@
     ]
    },
     {
+    "name": "TOW II Missiles",
+    "points": 60,
+    "weapons": [
+      {"name": "TOW II Launcher", "range": 120, "shots": 1, "pen": "+10", "special_rules": ["Guided","HE(3\")","Shaped Charge", "Top Attack"]}
+    ]
+   },
+    {
       "name": "ERA",
       "points": 30,
       "special_rules": ["Explosive-Reactive Armour"]
     }
   ],
-  "special_rules": ["Radios","Recce"],
+  "special_rules": ["Radios","Recce", "Stabilized"],
   "weapons": [
     {"name": "Co-Axial Light Machine Gun", "range": 36, "shots": 4, "pen": "-", "special_rules": []},
     {"name": "Heavy Autocannon", "range": 48, "shots": 2, "pen": "+3", "special_rules": ["HE(1\")"]}

@@ -40,7 +40,7 @@
       "adds_models": true
     },
     {
-      "name": "Replace Mosin Nagant with AKM",
+      "name": "Replace Mosin Nagant with AK-47",
       "for": "Insurgent",
       "points": 2,
       "replaces": "Mosin Nagant"
@@ -65,7 +65,7 @@
   "special_rules": ["Fieldcraft","Infiltrators","Scouts","Tough Fighters","Disorderly"],
   "weapons": [
     {"name": "Mosin Nagant", "range": 24, "shots": 1, "pen": "-", "special_rules": []},
-    {"name": "AKM","range": 18,"shots": 2,"pen": "-","special_rules": []},
+    {"name": "AK-47","range": 18,"shots": 2,"pen": "-","special_rules": []},
     {"name": "PKM","range": 24,"shots": 2,"pen": "+1","special_rules": ["Machine Gun","Team Weapon"]}
   ]
 }

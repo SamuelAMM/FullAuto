@@ -43,7 +43,7 @@ UNIT_FIELDS = {
 PLATOON_FIELDS = {
     "name": str, "description": str, "platoon_special_rules": list, "slots": list,
 }
-RULE_FIELDS = {"name": str, "text": str}
+RULE_FIELDS = {"name": str, "text": str, "movement": dict}
 UNIT_RULE_FIELDS = {**RULE_FIELDS, "points": (*NUMBER, dict), "requires": str, "only_for": list}
 CHOICE_FIELDS = {
     "name": str, "points": (*NUMBER, dict), "special_rules": list, "special_statistics": dict,
@@ -98,6 +98,7 @@ def find_rule(reference, rules):
     if not rule:  # not every rule needs a description, so this is not a problem
         return {"name": reference}
     return {
+        **rule,
         "name": f'{rule["name"]} ({value})' if value else rule["name"],
         "text": rule.get("text", "").replace("{x}", value or "X"),
     }

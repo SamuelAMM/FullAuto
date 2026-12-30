@@ -21,7 +21,7 @@
     },
     {
       "slot": "Support",
-      "units": ["Explosive Vest Squad"],
+      "units": ["Explosive Vest Squad","insurgent_sniper"],
       "min": 0,
       "max": 4,
       "symbol": "artillery",

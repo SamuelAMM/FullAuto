@@ -14,9 +14,9 @@
     },
     {
       "slot": "Standard Infantry",
-      "units": ["army_squad"],
+      "units": ["army_squad","Army Rangers"],
       "min": 2,
-      "max": 2,
+      "max": 4,
       "symbol": "infantry",
       "size": 2
     },
@@ -24,7 +24,7 @@
       "slot": "Armored Vehicle",
       "units": ["bradley_ifv"],
       "min": 0,
-      "max": 2,
+      "max": 3,
       "symbol": "mechanized",
       "size": 1
     },

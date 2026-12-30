@@ -301,6 +301,19 @@ const Rules = (() => {
     return people;
   }
 
+  /* [name, printed value, value now] for each kind of movement. A rule on a weapon that
+     is carried can change it, once per rule however many of the weapons there are. */
+  function movement(unit, entry) {
+    const rules = weapons(unit, entry).flatMap((w) => w.special_rules ?? []).filter((r) => r.movement);
+    const changes = [...new Map(rules.map((r) => [r.name, r])).values()].flatMap((r) => Object.entries(r.movement));
+    return Object.entries(unit.movement ?? {}).map(([name, value]) => {
+      const text = String(value ?? "").trim();
+      const change = changes.filter(([key]) => key.toLowerCase() === name.toLowerCase())
+        .reduce((sum, [, by]) => sum + (Number(by) || 0), 0);
+      return [name, value, change && /^\d+(\.\d+)?$/.test(text) ? Math.max(0, Number(text) + change) : value];
+    });
+  }
+
   /* The squad as it stands, a line per kind of model: "1x Sergeant \u2013 Sig Spear, Body Armour". */
   function loadout(unit, entry) {
     const lines = [];
@@ -389,6 +402,6 @@ const Rules = (() => {
 
   return {
     number, isTiered, qualities, cost, newEntry, taken, picked, pick, isBought, models, hasKind, isSingle, singular, available, optionMax, tidy,
-    entryPoints, statChanges, statistics, addedRules, weapons, loadout, platoonPoints, listPoints, allows, assign, filled, surplus, hasRoom, slotLabel, platoonProblems, listProblems,
+    entryPoints, statChanges, statistics, addedRules, weapons, movement, loadout, platoonPoints, listPoints, allows, assign, filled, surplus, hasRoom, slotLabel, platoonProblems, listProblems,
   };
 })();

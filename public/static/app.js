@@ -240,7 +240,7 @@ function unitCard(unit, entry, list, warning) {
   const columns = (label, cells, className) =>
     h("div", { class: `row ${className ?? ""}` }, h("b", {}, label), h("div", { class: "cells" }, cells));
 
-  const movement = Object.entries(unit.movement ?? {});
+  const movement = Rules.movement(unit, entry);
   const stats = Object.entries(unit.stats ?? {});
   const isShared = ([, values]) => tiers.length !== 1 && [values].flat().length === 1;
   const perQuality = stats.filter((stat) => !isShared(stat));
@@ -372,8 +372,10 @@ function unitCard(unit, entry, list, warning) {
     rows);
 
   const profile = [
-    movement.length > 0 && columns("Movement Rate:", movement.map(([name, value]) =>
-      h("span", {}, h("i", {}, name), h("br"), shown(Text.distance(value))))),
+    movement.length > 0 && columns("Movement Rate:", movement.map(([name, printed, value]) =>
+      h("span", {}, h("i", {}, name), h("br"),
+        value !== printed && [h("s", { class: "muted" }, Text.distance(printed)), " "],
+        shown(Text.distance(value))))),
     // One value for every quality is plain text, placed above the quality headers.
     stats.filter(isShared).map(([label, values]) => h("div", { class: "row" },
       h("b", {}, `${label}:`), h("b", {}, shown([values].flat()[0])))),

@@ -37,7 +37,7 @@
   },
   {
     "name": "Advanced Targeting Computer",
-    "text": "Whenever this weapon is selected to shoot and successfully hits a target, that target may not make a Cover Save."
+    "text": "If this unit is rated *Veteran*, whenever this weapon is selected to shoot and successfully hits a target, that target may not make a Cover Save."
   },
   {
     "name": "Shoot And Scoot",
@@ -90,5 +90,14 @@
   {
     "name": "Stabilized",
     "text": "Weapons fired by this unit ignore the normal to-hit penalty for moving and shooting."
+  },
+  {
+    "name": "Single-Use",
+    "text": "A weapon with the *Single-Use* Special Rule may only be used by a unit once per battle."
+  },
+  {
+    "name": "Hefty",
+    "text": "A weapon with the *Hefty* Special Rule reduces the speeed of a unit who carries it by 2\"/4\".",
+    "movement": {"Advance": -2, "Run": -4}
   }
 ]

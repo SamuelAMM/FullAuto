@@ -41,7 +41,7 @@
     {
       "name": "The Lieutenant may replace M4A1 with M7A1 (Sig Spear)",
       "for": "Lieutenant",
-      "points": 5,
+      "points": 7,
       "replaces": "M4A1"
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "Replace M4A1 with M7A1 (Sig Spear)",
       "for": "Infantryman",
-      "points": 5,
+      "points": 7,
       "replaces": "M4A1"
     },
     {

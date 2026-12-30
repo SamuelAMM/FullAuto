@@ -1,0 +1,35 @@
+{
+  "name": "Insurgent Sniper",
+  "slot": "Support",
+  "description": "",
+  "models": 2,
+  "details": {
+    "Unit Composition": "1 Sniper",
+    "Unit Type": "Support",
+    "Base Size": "25mm",
+    "Standard Weapon": "SVD 'Dragunov'"
+  },
+  "movement": {
+    "Advance": "6",
+    "Run": "12"
+  },
+  "points": {
+    "Regular": 50,
+    "Veteran": 60
+  },
+  "stats": {
+    "Damage Value": ["4+", "5+"],
+    "Morale Value": ["9", "10"]
+  },
+  "special_statistics": {
+    "Guts": 0,
+    "Luck": 1,
+    "Initiative": 0
+  },
+  "options": [],
+  "upgrades": [],
+  "special_rules": ["Infiltrator","Sniper"],
+  "weapons": [
+    {"name": "SVD 'Dragunov'","range": 36,"shots": 1,"pen": "-","special_rules": []}
+  ]
+}

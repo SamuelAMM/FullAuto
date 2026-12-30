@@ -1,0 +1,81 @@
+{
+  "name": "Rangers Squad",
+  "slot": "Standard Infantry",
+  "description": "",
+  "models": 5,
+  "details": {
+    "Unit Composition": "1 Sergeant, 4 Infantrymen",
+    "Unit Type": "Basic Infantry",
+    "Base Size": "25mm",
+    "Standard Weapon": "M4A1"
+  },
+  "movement": {
+    "Advance": "8",
+    "Run": "16"
+  },
+  "points": {
+    "Regular": 120,
+    "Veteran": 140
+  },
+  "stats": {
+    "Damage Value": ["4+", "5+"],
+    "Morale Value": ["9+", "10+"]
+  },
+  "special_statistics": {
+    "Guts": 2,
+    "Luck": 0,
+    "Initiative": 0
+  },
+  "options": [
+    {
+      "name": "Additional Infantrymen",
+      "note": "No Mixed Quality",
+      "points": {
+        "Regular": 24,
+        "Veteran": 28
+      },
+      "limit": 5,
+      "adds_models": true
+    },
+    {
+      "name": "The Sergeant may take a Radio",
+      "for": "Sergeant",
+      "points": 10,
+      "special_rules": ["Radios"]
+    },
+    {
+      "name": "The Sergeant may replace M4A1 with Scar-H",
+      "for": "Sergeant",
+      "points": 3,
+      "replaces": "M4A1"
+    },
+    {
+      "name": "Replace M4A1 with Scar-H",
+      "for": "Infantryman",
+      "points": 3,
+      "replaces": "M4A1"
+    },
+    {
+      "name": "One man may take a M240",
+      "for": "Infantryman",
+      "points": 15,
+      "replaces": "M4A1",
+      "limit": 1
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Grenades",
+      "points": 3,
+      "weapons": [
+        {"name": "M67 Fragmentation Grenade", "range": 6, "shots": 1, "pen": "-", "special_rules": ["HE(1\")","Single-Use"]}
+      ]
+    }
+  ],
+  "special_rules": ["Tough Fighters","Fanatics","Body Armour"],
+  "weapons": [
+    {"name": "M4A1", "range": 18, "shots": 2, "pen": "-", "special_rules": ["Assault"]},
+    {"name": "Scar-H","range": 36,"shots": 2,"pen": "+1","special_rules": ["Assault","Hefty"]},
+    {"name": "M240","range": 36,"shots": 5,"pen": "+1","special_rules": ["Machine Gun","Team Weapon","Hefty"]}
+  ]
+}

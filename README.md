@@ -220,6 +220,7 @@ Every rule is written once, as a `{ }` in the list in `special_rules.json`:
 | --- | --- | --- |
 | `name` **required** | `"name": "Blast"` | What other files call it. Use each name once. |
 | `text` | `"text": "Hits every model within {x} of the target."` | What it does. `{x}` is filled in by whatever uses the rule. |
+| `movement` | `"movement": {"Advance": -2, "Run": -4}` | For a weapon's rule: changes the movement of a unit carrying it, once however many it carries. |
 
 ### Using a rule
 
